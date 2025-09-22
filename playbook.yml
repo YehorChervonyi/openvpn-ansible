@@ -1,0 +1,7 @@
+---
+- name: Setup OpenVPN server
+  hosts: openvpn
+  become: true
+
+  roles:
+    - basic
